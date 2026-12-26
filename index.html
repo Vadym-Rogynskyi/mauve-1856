@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mauve, 1856</title>
+<meta name="description" content="A teenager tried to make medicine in his attic and made a color instead. Dye the cloth yourself and see what purple used to cost.">
+<meta property="og:title" content="Mauve, 1856">
+<meta property="og:description" content="A teenager tried to make medicine in his attic and made a color instead. Dye the cloth yourself and see what purple used to cost.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/mauve-1856/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/mauve-1856/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8E4585">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><h1>Mauve</h1><p>Easter holidays, London, 1856. William Perkin is eighteen. His professor has gone home to Germany. In a makeshift lab at the top of his parents’ house he is trying to make quinine, the malaria drug, out of coal tar. It is not going well.</p></div><svg id="fl" viewBox="0 0 520 620" role="img" aria-label="A flask of purple liquid"></svg></header><section class="y"><h2>A black mess</h2><p>What he got was sludge. Any sensible student would have thrown it away. Perkin rinsed the flask with alcohol and noticed the liquid turn a startling purple. He dipped in a scrap of silk. It took the color, and washing did not take it out.</p><p>He did not have quinine. Nobody managed to build that in a lab until the 1940s. He had the first mass-produced synthetic dye.</p></section><section class="v"><div><h2>Dye some silk</h2><p>Set how strong the bath is and how long you leave the cloth. Then hold it up. In Perkin’s day, matching one batch to the next was half the job.</p><label><b>Strength</b><br><input type="range" id="st" min="0" max="100" value="45"></label><br><label><b>Minutes</b> <span id="mn"></span><br><input type="range" id="tm" min="0" max="60" value="20"></label><p id="dn" aria-live="polite" style="font-weight:700;margin-top:10px"></p><button class="bt" id="dp">Dip the cloth</button><button class="bt" id="nw">Fresh cloth</button></div><svg id="ba" viewBox="0 0 620 560" role="img" aria-label="Dye bath"></svg></section><section class="d"><h2>What purple used to cost</h2><p>For the Romans, purple came from sea snails. In 1909 a chemist, Paul Friedländer, set out to extract enough to study. It took him 12,000 snails to get 1.4 grams. Choose a garment.</p><input type="range" id="gr" min="1" max="100" value="12" aria-label="Grams of dye"><p id="gl"></p><div id="sn" aria-live="polite"></div><div id="sg"></div></section><section class="p"><h2>Mauve measles</h2><p>Perkin took a patent in August 1856, left college against his professor’s advice, and talked his father into spending the family savings on a factory. Queen Victoria wore mauve to her daughter’s wedding in January 1858. Empress Eugénie of France liked it too, since it went with her eyes. The magazine Punch complained of an outbreak of mauve measles. Slide through the seasons.</p><input type="range" id="yr" min="0" max="100" value="20" aria-label="Season"><div id="ss"></div><p id="sy" style="font-weight:700" aria-live="polite"></p></section><section><h2>The purple family tree</h2><p>The dye itself was out of fashion in about ten years. What lasted was the discovery that you could look for useful molecules on purpose, and that coal tar, a stinking waste product, was full of them. Tap a branch.</p><div id="tr"></div><p id="ti" aria-live="polite" style="font-weight:700;min-height:4.5em"></p><p>Perkin sold his business at thirty-six and went back to research for its own sake. Some stories make him a lucky boy. Luck gave him a purple stain. He was the one who stopped to look.</p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
